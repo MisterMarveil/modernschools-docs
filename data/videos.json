@@ -265,5 +265,60 @@
     "pages": [
       "/documents/honour-roll"
     ]
+  },
+  "livret-scolaire": {
+    "title": {
+      "fr": "Les livrets scolaires",
+      "en": "School report books (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/documents/report-cards"
+    ]
+  },
+  "gabarit-couverture": {
+    "title": {
+      "fr": "Le gabarit de couverture",
+      "en": "The cover template (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/documents/report-cards"
+    ]
+  },
+  "cartes-scolaires": {
+    "title": {
+      "fr": "Les cartes scolaires et leur rapport d'audit",
+      "en": "School ID cards and their audit report (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/documents/id-cards"
+    ]
+  },
+  "reinitialiser-mot-de-passe": {
+    "title": {
+      "fr": "Réinitialiser un mot de passe",
+      "en": "Reset a password (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/users/roles"
+    ]
+  },
+  "ajouter-matiere": {
+    "title": {
+      "fr": "Ajouter une matière",
+      "en": "Add a subject (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/structure/subjects"
+    ]
   }
 }

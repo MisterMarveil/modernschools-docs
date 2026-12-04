@@ -180,5 +180,50 @@
    "/documents/honour-roll"
   ],
   "voice": "Le tableau d'honneur. Dans Rapports, ouvrez Tableau d'honneur. Choisissez la période, puis la classe : ModernSchools détecte les élèves méritants, ceux dont la moyenne de la période atteint douze sur vingt, du meilleur au moins bon. Cliquez sur Générer tableau d'honneur, puis confirmez. Pour un seul élève, choisissez-le d'abord dans la liste. Un tableau est préparé pour chaque élève, et la progression s'affiche. À la fin, le fichier PDF apparaît dans l'explorateur, dans le dossier Honour-Roll : cliquez dessus pour le télécharger. Chaque page porte l'en-tête de l'établissement, le nom de l'élève, sa classe, la période, sa moyenne et sa mention, prête à être signée par le chef d'établissement."
+ },
+ "livret-scolaire": {
+  "title": "Les livrets scolaires",
+  "subtitle": "Administration, secrétariat",
+  "total": 60,
+  "pages": [
+   "/documents/report-cards"
+  ],
+  "voice": "Les livrets scolaires. Dans Paramètres, ouvrez Livret scolaire. L'onglet Couverture règle le titre, les couleurs, la police et les informations de l'élève ; l'aperçu, à droite, suit chaque changement. Dans Pages intérieures, cochez les blocs à imprimer, comme le visa des parents par période ou le suivi de l'assiduité, puis enregistrez. Pour imprimer, ouvrez Rapports, puis Livrets scolaires. Choisissez tout l'établissement, une classe ou quelques élèves, le livret A3 plié ou des pages A4, puis cliquez sur Générer. Décochez Incruster les données des élèves pour obtenir un livret vierge, à reproduire chez l'imprimeur. Le fichier arrive dans le dossier covers de l'explorateur. En A3, l'extérieur porte la quatrième et la première de couverture ; l'intérieur, les pages deux et trois, prêtes à accueillir les bulletins."
+ },
+ "gabarit-couverture": {
+  "title": "Le gabarit de couverture",
+  "subtitle": "Administration",
+  "total": 60,
+  "pages": [
+   "/documents/report-cards"
+  ],
+  "voice": "Le gabarit de couverture. Votre établissement a déjà une couverture validée ? Dans les paramètres du livret, choisissez le modèle Gabarit importé, puis ouvrez Gabarits de couverture. Nommez le gabarit et cliquez sur Créer. Dans l'onglet Gabarit, déposez le fond : un PDF ou une image A4, sans élève. Un PDF de deux pages fournit aussi le verso. Dans Informations, cochez ce qui doit être imprimé : nom, naissance, classe, matricule, photo, numéro d'ordre. Glissez chaque cadre sur sa ligne, réglez la police, la taille et la couleur, et chargez un vrai élève pour vérifier. Choisissez ensuite pour qui le gabarit est utilisé, tout l'établissement ou un cycle, et cochez le filigrane si besoin. Aperçu PDF montre exactement ce qui sera imprimé. Enfin, générez les livrets comme d'habitude : chaque élève reçoit sa couverture, avec le verso importé."
+ },
+ "cartes-scolaires": {
+  "title": "Les cartes scolaires et leur rapport d'audit",
+  "subtitle": "Administration, secrétariat",
+  "total": 60,
+  "pages": [
+   "/documents/id-cards"
+  ],
+  "voice": "Les cartes scolaires et leur rapport d'audit. Dans Rapports, ouvrez Cartes scolaires et choisissez la classe. Générer cartes scolaires PDF prépare les cartes ; le fichier apparaît dans l'explorateur. Sur une carte, une information manquante se voit tout de suite. Avant d'imprimer, cliquez donc sur Rapport. ModernSchools télécharge un PDF d'audit, pour la classe choisie ou pour tout l'établissement. La synthèse donne le nombre de cartes prêtes, signale le cachet, le visa et le nominatif du chef d'établissement, et compte les informations manquantes par classe. Une page par classe indique, pour chaque élève, ce qui est présent et ce qui reste à compléter : photo, date et lieu de naissance, noms des parents. La dernière page dit où corriger chaque information. Transmettez le rapport à la hiérarchie, complétez, puis relancez-le : une classe à cent pour cent est prête à imprimer."
+ },
+ "reinitialiser-mot-de-passe": {
+  "title": "Réinitialiser un mot de passe",
+  "subtitle": "Administration",
+  "total": 60,
+  "pages": [
+   "/users/roles"
+  ],
+  "voice": "Réinitialiser un mot de passe. Un utilisateur a oublié son mot de passe ? L'administration ne le saisit jamais : elle le réinitialise. Dans Utilisateurs, ouvrez le compte concerné. Dans le menu Actions, choisissez Réinitialiser le mot de passe, puis confirmez. Le compte reprend le mot de passe par défaut de son groupe. Pour les administrateurs opérationnels et la direction : admin. Pour le responsable des études : censeur pass. Pour les chargés de discipline : sur pass. Pour les comptables : compta pass. Pour les enseignants : prof pass. Ces mots de passe s'écrivent en un seul mot, en minuscules. Communiquez l'identifiant à la personne. À sa connexion, ModernSchools l'oblige à choisir un nouveau mot de passe, personnel, avant d'accéder à l'application. Si le compte n'a aucun groupe, ajoutez-lui d'abord un groupe."
+ },
+ "ajouter-matiere": {
+  "title": "Ajouter une matière",
+  "subtitle": "Administration, responsable des études",
+  "total": 60,
+  "pages": [
+   "/structure/subjects"
+  ],
+  "voice": "Ajouter une matière. Dans Paramètres, Structures, ouvrez Matières et cliquez sur Ajouter. Choisissez le groupe de matières, par exemple matières littéraires, puis saisissez le nom en français et son abréviation, celle qui figure sur le bulletin. Dans la version anglaise, saisissez le nom et l'abréviation en anglais, utiles aux bulletins bilingues. Cliquez sur Créer et retourner à la liste : la matière apparaît. Il reste à la rattacher aux classes. Le responsable des études ouvre Contraintes, choisit la matière et la classe, puis indique le quota horaire hebdomadaire et le coefficient ; chaque valeur est enregistrée aussitôt. Enfin, placez la matière dans l'emploi du temps avec son enseignant : c'est ce qui lui permet d'en saisir les notes."
  }
 }
