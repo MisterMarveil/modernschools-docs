@@ -1,269 +1,324 @@
 {
-  "trouver-mon-etablissement": {
-    "title": {
-      "fr": "Trouver son établissement et se connecter",
-      "en": "Find your school and sign in (in French)"
-    },
-    "duration": "0:40",
-    "youtube": "QMzar7HQ9ZE",
-    "pages": [
-      "/getting-started/find-school"
-    ]
+ "trouver-mon-etablissement": {
+  "title": {
+   "fr": "Trouver son établissement et se connecter",
+   "en": "Find your school and sign in (in French)"
   },
-  "premiere-connexion": {
-    "title": {
-      "fr": "Première connexion : sécuriser son compte",
-      "en": "First sign-in: secure your account (in French)"
-    },
-    "duration": "0:46",
-    "youtube": "f7vlZnw0UnM",
-    "pages": [
-      "/getting-started/sign-in"
-    ]
+  "duration": "0:40",
+  "youtube": "QMzar7HQ9ZE",
+  "pages": [
+   "/getting-started/find-school"
+  ]
+ },
+ "premiere-connexion": {
+  "title": {
+   "fr": "Première connexion : sécuriser son compte",
+   "en": "First sign-in: secure your account (in French)"
   },
-  "ajouter-eleve": {
-    "title": {
-      "fr": "Ajouter un élève et lui affecter une classe",
-      "en": "Add a student and assign a class (in French)"
-    },
-    "duration": "0:57",
-    "youtube": "gHFKK6YieKQ",
-    "pages": [
-      "/students/add"
-    ]
+  "duration": "0:46",
+  "youtube": "f7vlZnw0UnM",
+  "pages": [
+   "/getting-started/sign-in"
+  ]
+ },
+ "ajouter-eleve": {
+  "title": {
+   "fr": "Ajouter un élève et lui affecter une classe",
+   "en": "Add a student and assign a class (in French)"
   },
-  "importer-eleves": {
-    "title": {
-      "fr": "Importer les élèves",
-      "en": "Import students (in French)"
-    },
-    "duration": "1:00",
-    "youtube": "",
-    "pages": [
-      "/students/import",
-      "/structure/initial-setup"
-    ]
+  "duration": "0:57",
+  "youtube": "gHFKK6YieKQ",
+  "pages": [
+   "/students/add"
+  ]
+ },
+ "importer-eleves": {
+  "title": {
+   "fr": "Importer les élèves",
+   "en": "Import students (in French)"
   },
-  "importer-photos": {
-    "title": {
-      "fr": "Importer les photos des élèves",
-      "en": "Import student photos (in French)"
-    },
-    "duration": "0:54",
-    "youtube": "AsN4n_3LUsE",
-    "pages": [
-      "/students/photos"
-    ]
+  "duration": "1:00",
+  "youtube": "",
+  "pages": [
+   "/students/import",
+   "/structure/initial-setup"
+  ]
+ },
+ "importer-photos": {
+  "title": {
+   "fr": "Importer les photos des élèves",
+   "en": "Import student photos (in French)"
   },
-  "inscrire-etablissement": {
-    "title": {
-      "fr": "Inscrire un établissement",
-      "en": "Register a school (in French)"
-    },
-    "duration": "0:50",
-    "youtube": "5fVouXmWLHM",
-    "pages": [
-      "/onboarding/new-school"
-    ]
+  "duration": "0:54",
+  "youtube": "AsN4n_3LUsE",
+  "pages": [
+   "/students/photos"
+  ]
+ },
+ "inscrire-etablissement": {
+  "title": {
+   "fr": "Inscrire un établissement",
+   "en": "Register a school (in French)"
   },
-  "saisir-notes": {
-    "title": {
-      "fr": "Saisir les notes des élèves",
-      "en": "Enter students' grades (in French)"
-    },
-    "duration": "0:59",
-    "youtube": "IG5CImCNc-A",
-    "pages": [
-      "/grades/enter-grades"
-    ]
+  "duration": "0:50",
+  "youtube": "5fVouXmWLHM",
+  "pages": [
+   "/onboarding/new-school"
+  ]
+ },
+ "saisir-notes": {
+  "title": {
+   "fr": "Saisir les notes des élèves",
+   "en": "Enter students' grades (in French)"
   },
-  "modifier-notes": {
-    "title": {
-      "fr": "Modifier une fiche de notes",
-      "en": "Edit a mark sheet (in French)"
-    },
-    "duration": "0:54",
-    "youtube": "mrTdo7eVjPc",
-    "pages": [
-      "/grades/edit-grades"
-    ]
+  "duration": "0:59",
+  "youtube": "IG5CImCNc-A",
+  "pages": [
+   "/grades/enter-grades"
+  ]
+ },
+ "modifier-notes": {
+  "title": {
+   "fr": "Modifier une fiche de notes",
+   "en": "Edit a mark sheet (in French)"
   },
-  "enseignant-connexion": {
-    "title": {
-      "fr": "Enseignant : première connexion",
-      "en": "Teacher: first sign-in (in French)"
-    },
-    "duration": "0:48",
-    "youtube": "",
-    "pages": [
-      "/getting-started/sign-in",
-      "/getting-started/my-profile"
-    ]
+  "duration": "0:54",
+  "youtube": "mrTdo7eVjPc",
+  "pages": [
+   "/grades/edit-grades"
+  ]
+ },
+ "enseignant-connexion": {
+  "title": {
+   "fr": "Enseignant : première connexion",
+   "en": "Teacher: first sign-in (in French)"
   },
-  "emploi-du-temps": {
-    "title": {
-      "fr": "Construire l'emploi du temps",
-      "en": "Build the timetable (in French)"
-    },
-    "duration": "0:46",
-    "youtube": "",
-    "pages": [
-      "/timetable/build"
-    ]
+  "duration": "0:48",
+  "youtube": "",
+  "pages": [
+   "/getting-started/sign-in",
+   "/getting-started/my-profile"
+  ]
+ },
+ "emploi-du-temps": {
+  "title": {
+   "fr": "Construire l'emploi du temps",
+   "en": "Build the timetable (in French)"
   },
-  "contraintes": {
-    "title": {
-      "fr": "Coefficients, quotas et compétences",
-      "en": "Coefficients, weekly hours and competences (in French)"
-    },
-    "duration": "0:58",
-    "youtube": "",
-    "pages": [
-      "/timetable/constraints"
-    ]
+  "duration": "0:46",
+  "youtube": "",
+  "pages": [
+   "/timetable/build"
+  ]
+ },
+ "contraintes": {
+  "title": {
+   "fr": "Coefficients, quotas et compétences",
+   "en": "Coefficients, weekly hours and competences (in French)"
   },
-  "creer-utilisateur": {
-    "title": {
-      "fr": "Créer un compte utilisateur",
-      "en": "Create a user account (in French)"
-    },
-    "duration": "1:00",
-    "youtube": "EwTfaB9BrL8",
-    "pages": [
-      "/users/create-teacher"
-    ]
+  "duration": "0:58",
+  "youtube": "",
+  "pages": [
+   "/timetable/constraints"
+  ]
+ },
+ "creer-utilisateur": {
+  "title": {
+   "fr": "Créer un compte utilisateur",
+   "en": "Create a user account (in French)"
   },
-  "modifier-eleves-masse": {
-    "title": {
-      "fr": "Modifier les élèves en masse",
-      "en": "Edit students in bulk (in French)"
-    },
-    "duration": "0:55",
-    "youtube": "",
-    "pages": [
-      "/students/batch-edit"
-    ]
+  "duration": "1:00",
+  "youtube": "EwTfaB9BrL8",
+  "pages": [
+   "/users/create-teacher"
+  ]
+ },
+ "modifier-eleves-masse": {
+  "title": {
+   "fr": "Modifier les élèves en masse",
+   "en": "Edit students in bulk (in French)"
   },
-  "statistiques": {
-    "title": {
-      "fr": "Le tableau de bord statistique",
-      "en": "The statistics dashboard (in French)"
-    },
-    "duration": "0:58",
-    "youtube": "",
-    "pages": [
-      "/analytics/overview"
-    ]
+  "duration": "0:55",
+  "youtube": "",
+  "pages": [
+   "/students/batch-edit"
+  ]
+ },
+ "statistiques": {
+  "title": {
+   "fr": "Le tableau de bord statistique",
+   "en": "The statistics dashboard (in French)"
   },
-  "creer-classe": {
-    "title": {
-      "fr": "Créer une nouvelle classe",
-      "en": "Create a new class (in French)"
-    },
-    "duration": "0:46",
-    "youtube": "ZeXjoHR6DdY",
-    "pages": [
-      "/structure/create-class"
-    ]
+  "duration": "0:58",
+  "youtube": "",
+  "pages": [
+   "/analytics/overview"
+  ]
+ },
+ "creer-classe": {
+  "title": {
+   "fr": "Créer une nouvelle classe",
+   "en": "Create a new class (in French)"
   },
-  "periodes-evaluation": {
-    "title": {
-      "fr": "Ajuster les dates des périodes d'évaluation",
-      "en": "Adjust evaluation period dates (in French)"
-    },
-    "duration": "0:48",
-    "youtube": "GHpmVQ7EdMo",
-    "pages": [
-      "/evaluations/configure-periods"
-    ]
+  "duration": "0:46",
+  "youtube": "ZeXjoHR6DdY",
+  "pages": [
+   "/structure/create-class"
+  ]
+ },
+ "periodes-evaluation": {
+  "title": {
+   "fr": "Ajuster les dates des périodes d'évaluation",
+   "en": "Adjust evaluation period dates (in French)"
   },
-  "comptes-perimetre": {
-    "title": {
-      "fr": "Groupes, périmètres et droits des utilisateurs",
-      "en": "User groups, scopes and rights (in French)"
-    },
-    "duration": "0:58",
-    "youtube": "WSqco_N5Za8",
-    "pages": [
-      "/users/roles"
-    ]
+  "duration": "0:48",
+  "youtube": "GHpmVQ7EdMo",
+  "pages": [
+   "/evaluations/configure-periods"
+  ]
+ },
+ "comptes-perimetre": {
+  "title": {
+   "fr": "Groupes, périmètres et droits des utilisateurs",
+   "en": "User groups, scopes and rights (in French)"
   },
-  "charge-discipline": {
-    "title": {
-      "fr": "Suivi disciplinaire",
-      "en": "Discipline follow-up (in French)"
-    },
-    "duration": "0:58",
-    "youtube": "toMxHQuifMQ",
-    "pages": [
-      "/discipline/rules"
-    ]
+  "duration": "0:58",
+  "youtube": "WSqco_N5Za8",
+  "pages": [
+   "/users/roles"
+  ]
+ },
+ "charge-discipline": {
+  "title": {
+   "fr": "Suivi disciplinaire",
+   "en": "Discipline follow-up (in French)"
   },
-  "responsable-etudes": {
-    "title": {
-      "fr": "Gestion des études",
-      "en": "Studies management (in French)"
-    },
-    "duration": "0:58",
-    "youtube": "Jf2xzCBJ7y8",
-    "pages": [
-      "/timetable/build",
-      "/timetable/constraints"
-    ]
+  "duration": "0:58",
+  "youtube": "toMxHQuifMQ",
+  "pages": [
+   "/discipline/rules"
+  ]
+ },
+ "responsable-etudes": {
+  "title": {
+   "fr": "Gestion des études",
+   "en": "Studies management (in French)"
   },
-  "changer-classe": {
-    "title": {
-      "fr": "Changer un élève de classe",
-      "en": "Move a student to another class (in French)"
-    },
-    "duration": "0:58",
-    "youtube": "O6NSIOeQHqI",
-    "pages": [
-      "/students/change-class"
-    ]
+  "duration": "0:58",
+  "youtube": "Jf2xzCBJ7y8",
+  "pages": [
+   "/timetable/build",
+   "/timetable/constraints"
+  ]
+ },
+ "changer-classe": {
+  "title": {
+   "fr": "Changer un élève de classe",
+   "en": "Move a student to another class (in French)"
   },
-  "importer-enseignants": {
-    "title": {
-      "fr": "Importer les enseignants",
-      "en": "Import teachers (in French)"
-    },
-    "duration": "1:00",
-    "youtube": "",
-    "pages": [
-      "/users/import-teachers"
-    ]
+  "duration": "0:58",
+  "youtube": "O6NSIOeQHqI",
+  "pages": [
+   "/students/change-class"
+  ]
+ },
+ "importer-enseignants": {
+  "title": {
+   "fr": "Importer les enseignants",
+   "en": "Import teachers (in French)"
   },
-  "proces-verbaux": {
-    "title": {
-      "fr": "Les procès-verbaux des résultats",
-      "en": "Results minutes (in French)"
-    },
-    "duration": "1:00",
-    "youtube": "",
-    "pages": [
-      "/documents/results-minutes"
-    ]
+  "duration": "1:00",
+  "youtube": "",
+  "pages": [
+   "/users/import-teachers"
+  ]
+ },
+ "proces-verbaux": {
+  "title": {
+   "fr": "Les procès-verbaux des résultats",
+   "en": "Results minutes (in French)"
   },
-  "conseil-classe": {
-    "title": {
-      "fr": "Le conseil de classe",
-      "en": "The class council (in French)"
-    },
-    "duration": "1:00",
-    "youtube": "",
-    "pages": [
-      "/class-council/run"
-    ]
+  "duration": "1:00",
+  "youtube": "",
+  "pages": [
+   "/documents/results-minutes"
+  ]
+ },
+ "conseil-classe": {
+  "title": {
+   "fr": "Le conseil de classe",
+   "en": "The class council (in French)"
   },
-  "tableau-honneur": {
-    "title": {
-      "fr": "Le tableau d'honneur",
-      "en": "The honour roll (in French)"
-    },
-    "duration": "1:00",
-    "youtube": "",
-    "pages": [
-      "/documents/honour-roll"
-    ]
-  }
+  "duration": "1:00",
+  "youtube": "",
+  "pages": [
+   "/class-council/run"
+  ]
+ },
+ "tableau-honneur": {
+  "title": {
+   "fr": "Le tableau d'honneur",
+   "en": "The honour roll (in French)"
+  },
+  "duration": "1:00",
+  "youtube": "",
+  "pages": [
+   "/documents/honour-roll"
+  ]
+ },
+ "livret-scolaire": {
+  "title": {
+   "fr": "Les livrets scolaires",
+   "en": "School report books (in French)"
+  },
+  "duration": "1:00",
+  "youtube": "",
+  "pages": [
+   "/documents/report-cards"
+  ]
+ },
+ "gabarit-couverture": {
+  "title": {
+   "fr": "Le gabarit de couverture",
+   "en": "The cover template (in French)"
+  },
+  "duration": "1:00",
+  "youtube": "",
+  "pages": [
+   "/documents/report-cards"
+  ]
+ },
+ "cartes-scolaires": {
+  "title": {
+   "fr": "Les cartes scolaires et leur rapport d'audit",
+   "en": "School ID cards and their audit report (in French)"
+  },
+  "duration": "1:00",
+  "youtube": "",
+  "pages": [
+   "/documents/id-cards"
+  ]
+ },
+ "reinitialiser-mot-de-passe": {
+  "title": {
+   "fr": "Réinitialiser un mot de passe",
+   "en": "Reset a password (in French)"
+  },
+  "duration": "1:00",
+  "youtube": "",
+  "pages": [
+   "/users/roles"
+  ]
+ },
+ "ajouter-matiere": {
+  "title": {
+   "fr": "Ajouter une matière",
+   "en": "Add a subject (in French)"
+  },
+  "duration": "1:00",
+  "youtube": "",
+  "pages": [
+   "/structure/subjects"
+  ]
+ }
 }
