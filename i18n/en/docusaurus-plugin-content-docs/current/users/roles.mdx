@@ -10,7 +10,7 @@ audience: ["school-admin", "direction"]
 availability: available
 estimated_time: "4 min"
 video: comptes-perimetre
-last_verified: 2026-11-18
+last_verified: 2026-12-04
 translation_key: users/roles
 ---
 Rights are granted by **user group** (**Settings → Users → User groups**).
@@ -27,7 +27,18 @@ Rights are granted by **user group** (**Settings → Users → User groups**).
 ## A user can no longer sign in
 
 1. **Settings → Users → Users**, then **Edit** on their row.
-2. Enter a new temporary password (twice), then **Update**.
-3. Hand it to the user in person: they will change it when they sign in.
+2. **Actions → Réinitialiser le mot de passe** menu, then confirm.
+3. The account gets its group's default password back. When they sign in, the user must choose a new one before using the application.
+
+| Group | Default password |
+|---|---|
+| Administrateurs Opérationnels | `admin` |
+| Administrateurs VIP | `admin` |
+| Responsable des études | `censeurpass` |
+| Chargés de discipline | `surpass` |
+| Comptables | `comptapass` |
+| Enseignants | `profpass` |
+
+An account with several groups gets the password of the first of its groups in this table. An account with no group cannot be reset: add a group first.
 
 Never send a password by e-mail or messaging app. See also [sign-in problems](/troubleshooting/sign-in).

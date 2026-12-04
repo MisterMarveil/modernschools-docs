@@ -10,7 +10,7 @@ audience: ["school-admin", "direction"]
 availability: available
 estimated_time: "4 min"
 video: comptes-perimetre
-last_verified: 2026-11-18
+last_verified: 2026-12-04
 translation_key: users/roles
 ---
 Les droits sont attribués par **groupe d'utilisateurs** (**Paramètres → Utilisateurs → Groupes d'utilisateurs**).
@@ -27,7 +27,18 @@ Les droits sont attribués par **groupe d'utilisateurs** (**Paramètres → Util
 ## Un utilisateur ne peut plus se connecter
 
 1. **Paramètres → Utilisateurs → Utilisateurs**, puis **Éditer** sur sa ligne.
-2. Saisissez un nouveau mot de passe provisoire (deux fois), puis **Mettre à jour**.
-3. Remettez-le à l'utilisateur en main propre : il le changera à sa connexion.
+2. Menu **Actions → Réinitialiser le mot de passe**, puis confirmez.
+3. Le compte reprend le mot de passe par défaut de son groupe. À sa connexion, l'utilisateur doit en choisir un nouveau avant d'accéder à l'application.
+
+| Groupe | Mot de passe par défaut |
+|---|---|
+| Administrateurs Opérationnels | `admin` |
+| Administrateurs VIP | `admin` |
+| Responsable des études | `censeurpass` |
+| Chargés de discipline | `surpass` |
+| Comptables | `comptapass` |
+| Enseignants | `profpass` |
+
+Un compte qui a plusieurs groupes prend celui du premier groupe de ce tableau. Un compte sans groupe ne peut pas être réinitialisé : ajoutez-lui d'abord un groupe.
 
 Ne communiquez jamais un mot de passe par e-mail ou par messagerie. Voir aussi [problèmes de connexion](/troubleshooting/sign-in).
