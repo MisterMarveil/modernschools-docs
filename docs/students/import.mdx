@@ -10,7 +10,7 @@ audience: ["secretary", "school-admin"]
 availability: available
 estimated_time: "15 min"
 video: importer-eleves
-last_verified: 2026-11-26
+last_verified: 2026-12-06
 translation_key: students/import
 ---
 <Prerequisite>
@@ -63,6 +63,16 @@ Le message indique les élèves importés et ceux déjà présents ; le cadre **
 :::info Tout ou rien
 Le fichier est contrôlé **en entier** avant toute écriture : à la moindre erreur (classe inconnue, champ obligatoire vide, date invalide, doublon dans le fichier), **rien n'est importé**. Un élève déjà présent (même nom, même prénom) n'est pas recréé : vous pouvez renvoyer un fichier complété.
 :::
+
+## Mettre à jour des fiches existantes
+
+Le même fichier sert à **compléter ou corriger** les fiches en cours d'année : noms des parents, nationalité, date ou lieu de naissance…
+
+1. Renseignez le **matricule unique** de chaque élève (sinon, il est reconnu à son nom et son prénom).
+2. Importez le fichier : les élèves déjà présents ne sont pas recréés, et ModernSchools affiche **chaque changement**, fiche par fiche (ancienne valeur → nouvelle). Rien n'est encore écrit.
+3. Cliquez sur **Mettre à jour ces fiches** et confirmez.
+
+Une case vide dans le fichier **n'efface jamais** une information déjà saisie.
 
 :::warning Données personnelles
 Ce fichier contient des données d'élèves mineurs : ne l'envoyez pas par messagerie et supprimez les copies après l'import.
