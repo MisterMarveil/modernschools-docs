@@ -320,5 +320,60 @@
     "pages": [
       "/structure/subjects"
     ]
+  },
+  "listes-utilisateurs": {
+    "title": {
+      "fr": "Imprimer les listes d'élèves et d'enseignants",
+      "en": "Print student and staff lists (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/documents"
+    ]
+  },
+  "releves-notes": {
+    "title": {
+      "fr": "Imprimer les fiches de relevé de notes",
+      "en": "Print mark transcript sheets (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/documents"
+    ]
+  },
+  "mettre-a-jour-eleves": {
+    "title": {
+      "fr": "Mettre à jour les fiches des élèves par import",
+      "en": "Update student records by import (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/students/import"
+    ]
+  },
+  "lisibilite-filigrane": {
+    "title": {
+      "fr": "Des notes lisibles sous le filigrane",
+      "en": "Readable marks under the watermark (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/documents/report-cards"
+    ]
+  },
+  "archives-annees": {
+    "title": {
+      "fr": "Consulter les archives des années précédentes",
+      "en": "Open previous years' archives (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/archives/overview"
+    ]
   }
 }

@@ -10,7 +10,7 @@ audience: ["secretary", "school-admin"]
 availability: available
 estimated_time: "15 min"
 video: importer-eleves
-last_verified: 2026-11-26
+last_verified: 2026-12-06
 translation_key: students/import
 ---
 <Prerequisite>
@@ -63,6 +63,16 @@ The message gives the students imported and those already present; the **Your sc
 :::info All or nothing
 The file is checked **in full** before anything is written: at the slightest error (unknown class, empty required field, invalid date, duplicate in the file), **nothing is imported**. A student already present (same last and first name) is not created again: you can send a completed file again.
 :::
+
+## Update existing records
+
+The same file **completes or corrects** records during the year: parents' names, nationality, date or place of birth…
+
+1. Fill in each student's **unique student ID** (otherwise the student is recognised by surname and first name).
+2. Import the file: students already present are not created again, and ModernSchools shows **each change**, record by record (old value → new). Nothing is written yet.
+3. Click **Mettre à jour ces fiches** and confirm.
+
+An empty cell in the file **never erases** information already entered.
 
 :::warning Personal data
 This file holds data about minors: do not send it by messaging and delete copies after the import.
