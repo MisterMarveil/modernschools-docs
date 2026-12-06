@@ -242,7 +242,7 @@
   "pages": [
    "/documents"
   ],
-  "voice": "Imprimer les fiches de relevé de notes. Dans Rapports, ouvrez Imprimés, puis choisissez Relevé de notes. Sélectionnez la classe, ou aucune pour tout l'établissement, et cliquez sur Générer. La fiche s'ouvre dans un nouvel onglet : la liste des élèves de la classe, et pour chaque période, une colonne par évaluation. En haut, l'enseignant inscrit son nom et sa matière. Imprimez-la depuis le navigateur : elle sort en paysage, à l'en-tête de l'établissement, avec le filigrane. Les enseignants y reportent leurs notes au fil des évaluations, avant de les saisir dans ModernSchools : une trace papier, utile en conseil de classe ou en cas de contestation."
+  "voice": "Imprimer les fiches de relevé de notes. Dans Rapports, ouvrez Imprimés, puis choisissez Relevé de notes. Sélectionnez la classe, puis cliquez sur Générer. La fiche s'ouvre dans un nouvel onglet : la liste des élèves de la classe, et pour chaque période, une colonne par évaluation. En haut, l'enseignant inscrit son nom et sa matière. Imprimez-la depuis le navigateur : elle sort en paysage, à l'en-tête de l'établissement, avec le filigrane. Les enseignants y reportent leurs notes au fil des évaluations, avant de les saisir dans ModernSchools : une trace papier, utile en conseil de classe ou en cas de contestation."
  },
  "mettre-a-jour-eleves": {
   "title": "Mettre à jour les fiches des élèves par import",
