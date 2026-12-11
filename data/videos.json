@@ -362,7 +362,7 @@
     "duration": "1:00",
     "youtube": "",
     "pages": [
-      "/documents/report-cards"
+      "/documents"
     ]
   },
   "archives-annees": {
@@ -374,6 +374,17 @@
     "youtube": "",
     "pages": [
       "/archives/overview"
+    ]
+  },
+  "taille-entete": {
+    "title": {
+      "fr": "Agrandir l'en-tête des documents",
+      "en": "Enlarge the document header (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/documents"
     ]
   }
 }
