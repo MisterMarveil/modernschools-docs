@@ -258,9 +258,9 @@
   "subtitle": "Administration",
   "total": 60,
   "pages": [
-   "/documents/report-cards"
+   "/documents"
   ],
-  "voice": "Des notes lisibles sous le filigrane. Le filigrane de l'établissement couvre chaque document PDF : il le protège contre la falsification. Mais sur les tableaux de notes, il peut gêner la lecture. Dans Configuration, Paramètres, réglez la lisibilité des tableaux sous le filigrane : aucun voile, voile léger, moyen ou fort. Le voile moyen est recommandé. Un voile blanc atténue alors le filigrane dans les tableaux de tous les documents : bulletins, procès-verbaux, listes. Les notes s'impriment nettes par-dessus. Le filigrane, lui, reste visible : il traverse toujours les notes, et garde toute sa force sur l'en-tête officiel. Enregistrez, puis régénérez vos documents."
+  "voice": "Des notes lisibles sous le filigrane. Le filigrane de l'établissement couvre chaque document PDF : il le protège contre la falsification. Mais sur les tableaux de notes, il peut gêner la lecture. Sur le tableau de bord, le bloc Présentation des documents PDF mène aux réglages : cliquez sur Régler les documents, puis ouvrez l'onglet Documents PDF. Dans le cadre Filigrane, choisissez le voile : aucun, léger, moyen ou fort. Le voile moyen est recommandé. Un voile blanc atténue alors le filigrane dans les tableaux de tous les documents : bulletins, procès-verbaux, listes, relevés. Les notes s'impriment nettes par-dessus. Le filigrane reste visible : il traverse toujours les notes, et garde toute sa force sur l'en-tête officiel. Cliquez sur Mettre à jour, puis régénérez vos documents."
  },
  "archives-annees": {
   "title": "Consulter les archives des années précédentes",
@@ -270,5 +270,14 @@
    "/archives/overview"
   ],
   "voice": "Consulter les archives des années précédentes. Dans ModernSchools, chaque année scolaire a sa propre adresse, ses données et ses comptes. Quand une année se termine, elle est conservée comme archive, consultable à tout moment. Pas besoin de retenir les adresses : sur le tableau de bord, le bloc Archives et autres années liste les années disponibles de votre établissement. Le même accès se trouve en haut de chaque page : cliquez sur l'année en cours pour voir les autres. Un clic ouvre, dans un nouvel onglet, la page de connexion de l'année choisie. Connectez-vous avec vos identifiants de cette année-là. Les liens apparaissent d'eux-mêmes dès qu'une archive est mise en ligne."
+ },
+ "taille-entete": {
+  "title": "Agrandir l'en-tête des documents",
+  "subtitle": "Administration",
+  "total": 60,
+  "pages": [
+   "/documents"
+  ],
+  "voice": "Agrandir l'en-tête des documents. Tous les documents PDF de l'établissement partagent le même en-tête : textes officiels, logo, année scolaire et devise. S'il vous paraît trop petit, cliquez sur Régler les documents, sur le tableau de bord, puis ouvrez l'onglet Documents PDF, cadre Taille de l'en-tête. Le premier réglage agrandit tout l'en-tête, proportionnellement : textes, logo et marges, de cent à deux cents pour cent. Les suivants n'agrandissent qu'une partie : les textes officiels, l'année scolaire, la devise ou le logo. Les deux s'additionnent : tout l'en-tête à cent trente pour cent, et la devise à cent cinquante, donnent une devise presque deux fois plus grande. Cliquez sur Mettre à jour : bulletins, listes, relevés et procès-verbaux suivent. Pour revenir à l'en-tête d'origine, remettez cent pour cent partout."
  }
 }
