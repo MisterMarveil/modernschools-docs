@@ -9,6 +9,7 @@ product: ["web"]
 audience: ["school-admin", "teacher", "secretary"]
 availability: available
 estimated_time: "3 min"
+video: mot-de-passe-oublie
 last_verified: 2026-11-18
 translation_key: troubleshooting/sign-in
 ---
@@ -23,7 +24,17 @@ You sign in at **your school's address**, not on the official website or the doc
 
 ## Forgotten password
 
-Ask your **school's administrator** for a temporary password (see [roles and access](/users/roles)). You will change it when you sign in. The BRIDGE team never asks for your password.
+Do not create a new account: ask your **school's administration** to **reset** your password.
+
+- **Administration**: **Users**, the person's record, **Actions** menu → **Réinitialiser le mot de passe** (reset password), then confirm. The account gets its group's default password (for teachers: `profpass`; every group in [roles and access](/users/roles)).
+
+<DocScreenshot src="web/users/reset-teacher-actions" alt="Record of a fictional teacher: Actions menu, reset password" />
+
+- **The person** signs in with their username and that password: ModernSchools immediately asks them to check their details and choose a personal password.
+
+<DocScreenshot src="web/sign-in/forgot-forced-password" alt="Sign-in with the default password: choosing a new password" />
+
+To change a known password later: **Mes informations** (my details), **Modification Mot de Passe** section (current password, then the new one twice). The BRIDGE team never asks for your password.
 
 ## The administrator cannot sign in
 

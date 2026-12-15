@@ -386,5 +386,39 @@
     "pages": [
       "/documents"
     ]
+  },
+  "mot-de-passe-oublie": {
+    "title": {
+      "fr": "Mot de passe oublié : que faire ?",
+      "en": "Forgot your password? (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/troubleshooting/sign-in",
+      "/getting-started/my-profile"
+    ]
+  },
+  "analyser-performances": {
+    "title": {
+      "fr": "Analyser les performances",
+      "en": "Analyse academic performance (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/analytics/overview"
+    ]
+  },
+  "bordereau-annuel": {
+    "title": {
+      "fr": "Le bordereau annuel et l'export Excel",
+      "en": "The annual results sheet and its Excel export (in French)"
+    },
+    "duration": "1:00",
+    "youtube": "",
+    "pages": [
+      "/documents/results-minutes"
+    ]
   }
 }
