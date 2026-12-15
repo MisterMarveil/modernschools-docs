@@ -279,5 +279,33 @@
    "/documents"
   ],
   "voice": "Agrandir l'en-tête des documents. Tous les documents PDF de l'établissement partagent le même en-tête : textes officiels, logo, année scolaire et devise. S'il vous paraît trop petit, cliquez sur Régler les documents, sur le tableau de bord, puis ouvrez l'onglet Documents PDF, cadre Taille de l'en-tête. Le premier réglage agrandit tout l'en-tête, proportionnellement : textes, logo et marges, de cent à deux cents pour cent. Les suivants n'agrandissent qu'une partie : les textes officiels, l'année scolaire, la devise ou le logo. Les deux s'additionnent : tout l'en-tête à cent trente pour cent, et la devise à cent cinquante, donnent une devise presque deux fois plus grande. Cliquez sur Mettre à jour : bulletins, listes, relevés et procès-verbaux suivent. Pour revenir à l'en-tête d'origine, remettez cent pour cent partout."
+ },
+ "mot-de-passe-oublie": {
+  "title": "Mot de passe oublié : que faire ?",
+  "subtitle": "Enseignants, avec la réinitialisation par l'administration",
+  "total": 60,
+  "pages": [
+   "/troubleshooting/sign-in",
+   "/getting-started/my-profile"
+  ],
+  "voice": "Mot de passe oublié : que faire ? À la connexion, ModernSchools affiche Identifiants invalides. Vérifiez votre identifiant, puis les majuscules du mot de passe. Si cela ne suffit pas, inutile de créer un nouveau compte : demandez à l'administration de réinitialiser votre mot de passe. Pour l'administration : dans Utilisateurs, ouvrez la fiche de l'enseignant. Dans le menu Actions, choisissez Réinitialiser le mot de passe, puis confirmez. Le compte reprend le mot de passe par défaut des enseignants : prof pass, en un seul mot, en minuscules. L'enseignant se connecte avec son identifiant et ce mot de passe. ModernSchools lui demande aussitôt de vérifier ses informations et de choisir un nouveau mot de passe, personnel. Plus tard, il peut le changer lui-même depuis Mes informations, en saisissant l'actuel puis le nouveau. Ne communiquez jamais votre mot de passe."
+ },
+ "analyser-performances": {
+  "title": "Analyser les performances",
+  "subtitle": "Statistiques : moyennes, réussite et meilleurs élèves",
+  "total": 60,
+  "pages": [
+   "/analytics/overview"
+  ],
+  "voice": "Analyser les performances. Dans Rapports, la colonne Performances regroupe les bulletins, les bordereaux, les tableaux d'honneur, les conseils de classe, l'état d'insertion des notes et les statistiques. Ouvrez Statistiques, puis Performances. La période retenue est le trimestre en cours ; changez-la en haut si besoin. Le premier graphique compare la moyenne des classes, le second répartit les élèves par tranche de moyenne. Le tableau Résultats par classe et par sexe donne les classés, les admis, et le taux de réussite des garçons, des filles et de l'ensemble, jusqu'à la ligne Établissement. Suivent les cinq meilleurs élèves, la synthèse de chaque classe, puis le palmarès de chaque classe. Pour une seule classe, choisissez-la dans le filtre et cliquez sur Filtrer."
+ },
+ "bordereau-annuel": {
+  "title": "Le bordereau annuel et l'export Excel",
+  "subtitle": "Procès-verbal de l'année et livret scolaire XLSX",
+  "total": 60,
+  "pages": [
+   "/documents/results-minutes"
+  ],
+  "voice": "Le bordereau annuel et l'export Excel. Dans Configuration, onglet pédagogique, trois réglages concernent les bordereaux. Bordereau compact : pour un trimestre, seule la moyenne de chaque matière est imprimée, au lieu de chaque évaluation. Les deux autres règlent l'export Excel : notes coefficiées, et élèves non classés. Dans Rapports, ouvrez Bordereaux de résultats. Choisissez Annuelle en titre, puis la classe, et cliquez sur Visualiser. Pour chaque élève : la moyenne annuelle de chaque matière, la moyenne générale et le rang. En haut à droite, Exporter Livret Scolaire télécharge un fichier Excel : les notes annuelles, le total, la moyenne annuelle et les moyennes des trois trimestres. Avec les notes coefficiées, chaque note est multipliée par son coefficient. L'export n'existe que pour le bordereau annuel."
  }
 }

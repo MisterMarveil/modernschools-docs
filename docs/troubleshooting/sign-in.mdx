@@ -9,6 +9,7 @@ product: ["web"]
 audience: ["school-admin", "teacher", "secretary"]
 availability: available
 estimated_time: "3 min"
+video: mot-de-passe-oublie
 last_verified: 2026-11-18
 translation_key: troubleshooting/sign-in
 ---
@@ -23,7 +24,17 @@ On se connecte sur **l'adresse de son école**, pas sur le site officiel ni sur 
 
 ## Mot de passe oublié
 
-Demandez à l'**administrateur de votre établissement** un mot de passe provisoire (voir [rôles et accès](/users/roles)). Vous le changerez à la connexion. L'équipe BRIDGE ne demande jamais votre mot de passe.
+Ne créez pas de nouveau compte : demandez à l'**administration de votre établissement** de **réinitialiser** votre mot de passe.
+
+- **Administration** : **Utilisateurs**, fiche de la personne, menu **Actions** → **Réinitialiser le mot de passe**, puis confirmer. Le compte reprend le mot de passe par défaut de son groupe (pour les enseignants : `profpass` ; tous les groupes dans [rôles et accès](/users/roles)).
+
+<DocScreenshot src="web/users/reset-teacher-actions" alt="Fiche d'un enseignant fictif : menu Actions, Réinitialiser le mot de passe" />
+
+- **La personne** se connecte avec son identifiant et ce mot de passe : ModernSchools lui demande aussitôt de vérifier ses informations et de choisir un mot de passe personnel.
+
+<DocScreenshot src="web/sign-in/forgot-forced-password" alt="Connexion avec le mot de passe par défaut : choix d'un nouveau mot de passe" />
+
+Pour changer plus tard un mot de passe connu : **Mes informations**, rubrique **Modification Mot de Passe** (mot de passe actuel, puis le nouveau deux fois). L'équipe BRIDGE ne demande jamais votre mot de passe.
 
 ## L'administrateur ne peut plus se connecter
 
